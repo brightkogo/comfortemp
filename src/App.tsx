@@ -297,7 +297,7 @@ export default function App() {
               My Orders
             </button>
             <button type="button" onClick={() => setActiveView('admin')} className="hover:text-[#141413]">
-              Admin Studio
+              Admin
             </button>
             <span className="text-[#A8A29E]">© 2026 COMFORT EMPIRE</span>
           </div>
