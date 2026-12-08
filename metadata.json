@@ -1,0 +1,8 @@
+{
+  "name": "COMFORT EMPIRE",
+  "description": "All-in-one lifestyle marketplace for fashion and beauty enthusiasts — featuring footwears, watches, dresses, facial creams, hair accessories, bags, jewelries, perfumes, secure checkout, real-time order tracking, and an executive inventory & customer admin dashboard.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
