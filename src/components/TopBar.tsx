@@ -22,7 +22,7 @@ export const TopBar: React.FC<TopBarProps> = ({
     { id: 'shop', label: 'Shop' },
     { id: 'track', label: 'Track Order' },
     { id: 'account', label: 'My Orders' },
-    { id: 'admin', label: 'Admin Studio' },
+    { id: 'admin', label: 'Admin' },
   ];
 
   const handleNav = (view: AppView) => {
