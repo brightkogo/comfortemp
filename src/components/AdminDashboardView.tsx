@@ -286,7 +286,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
             Comfort Empire Operations
           </p>
           <h1 className="font-display text-3xl font-semibold text-[#141413]">
-            Admin Studio Access
+            Admin Access
           </h1>
           <p className="text-sm text-[#57534E]">
             {user
@@ -572,7 +572,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
           {/* Top Breadcrumb Bar */}
           <div className="px-6 py-4 border-b border-[#E5E2DC] flex flex-wrap items-center justify-between gap-4">
             <div className="text-xs text-[#78716C] flex items-center gap-2">
-              <span>Admin Studio</span>
+              <span>Admin</span>
               <span>/</span>
               <span className="font-semibold text-[#141413]">
                 {sidebarItems.find((i) => i.id === activeTab)?.label}
