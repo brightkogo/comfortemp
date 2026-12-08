@@ -152,7 +152,7 @@ async function createServer() {
         <p style="font-size:11px;letter-spacing:2px;text-transform:uppercase;color:#9A7B4F;margin:0 0 8px;">COMFORT EMPIRE — NEW ORDER</p>
         <h1 style="font-size:22px;margin:0 0 16px;">Order ${escapeHtml(body.trackingCode)} Placed</h1>
         <p style="font-size:14px;color:#57534E;margin:0 0 20px;">
-          A new order has been submitted and is ready for verification in <strong>Admin Studio</strong>.
+          A new order has been submitted and is ready for verification in <strong>Admin</strong>.
         </p>
         <div style="background:#FFFFFF;border:1px solid #E5E2DC;padding:16px;margin-bottom:20px;font-size:13px;line-height:1.6;">
           <div><strong>Customer:</strong> ${escapeHtml(body.customerName)} (${escapeHtml(body.customerEmail)})</div>
