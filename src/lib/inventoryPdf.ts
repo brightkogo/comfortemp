@@ -9,7 +9,7 @@ export function downloadInventoryPdf(
   const doc = new jsPDF({ orientation: 'landscape', unit: 'pt', format: 'a4' });
   const now = new Date();
   const dateStr = now.toISOString().slice(0, 10);
-  const printedAt = now.toLocaleString('en-US', {
+  const printedAt = now.toLocaleString('en-GH', {
     month: 'short',
     day: 'numeric',
     year: 'numeric',
