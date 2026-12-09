@@ -1,7 +1,7 @@
 import React, { useMemo, useState } from 'react';
 import { ArrowRight, Search, ShieldCheck, Sparkles, Truck, Watch } from 'lucide-react';
 import { User } from 'firebase/auth';
-import { Category, formatCurrency, Product } from '../types/commerce';
+import { Category, formatCurrency, FREE_SHIPPING_THRESHOLD, Product } from '../types/commerce';
 import { HERO_IMAGE_PATH } from '../data/seedCatalog';
 import { ProductVisual } from './ProductVisual';
 import { signInWithGoogle } from '../lib/firebase';
