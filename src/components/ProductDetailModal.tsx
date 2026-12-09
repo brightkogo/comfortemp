@@ -1,6 +1,6 @@
 import React, { useEffect, useState } from 'react';
 import { Minus, Plus, ShieldCheck, Truck, X } from 'lucide-react';
-import { formatCurrency, Product } from '../types/commerce';
+import { formatCurrency, FREE_SHIPPING_THRESHOLD, Product } from '../types/commerce';
 import { ProductVisual } from './ProductVisual';
 
 interface ProductDetailModalProps {
@@ -164,7 +164,7 @@ export const ProductDetailModal: React.FC<ProductDetailModalProps> = ({
             <div className="flex flex-wrap items-center justify-between gap-2 text-xs text-[#78716C]">
               <span className="inline-flex items-center gap-1.5">
                 <Truck className="w-3.5 h-3.5 text-[#9A7B4F]" aria-hidden="true" />
-                Complimentary shipping over $250
+                Complimentary shipping over {formatCurrency(FREE_SHIPPING_THRESHOLD)}
               </span>
               <span className="inline-flex items-center gap-1.5">
                 <ShieldCheck className="w-3.5 h-3.5 text-[#9A7B4F]" aria-hidden="true" />
