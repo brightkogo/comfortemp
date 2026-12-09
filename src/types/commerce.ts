@@ -191,9 +191,9 @@ export const FREE_SHIPPING_THRESHOLD = 250;
 export const FLAT_SHIPPING_FEE = 18;
 
 export function formatCurrency(amount: number): string {
-  return new Intl.NumberFormat('en-US', {
+  return new Intl.NumberFormat('en-GH', {
     style: 'currency',
-    currency: 'USD',
+    currency: 'GHS',
     minimumFractionDigits: 2,
     maximumFractionDigits: 2,
   }).format(amount);
