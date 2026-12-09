@@ -141,8 +141,8 @@ async function createServer() {
         (item) => `
         <tr>
           <td style="padding:8px 12px;border-bottom:1px solid #E5E2DC;">${escapeHtml(item.name)} (${escapeHtml(item.variant)})<br/><span style="color:#78716C;font-size:12px;">${escapeHtml(item.sku)}</span></td>
-          <td style="padding:8px 12px;border-bottom:1px solid #E5E2DC;text-align:center;">${Number(item.quantity) || 1}</td>
-          <td style="padding:8px 12px;border-bottom:1px solid #E5E2DC;text-align:right;">$${Number(item.lineTotal || 0).toFixed(2)}</td>
+          <td style="padding:8px 12px;border-bottom:1px solid #E5E2DC;text-align:center;">GHS ${Number(item.quantity) || 1}</td>
+          <td style="padding:8px 12px;border-bottom:1px solid #E5E2DC;text-align:right;">GHS ${Number(item.lineTotal || 0).toFixed(2)}</td>
         </tr>`
       )
       .join('');
@@ -171,7 +171,7 @@ async function createServer() {
           <tbody>${itemsRows}</tbody>
         </table>
         <p style="font-size:16px;font-weight:bold;text-align:right;margin:0;">
-          Order Total: $${Number(body.totalAmount || 0).toFixed(2)}
+          Order Total: GHS ${Number(body.totalAmount || 0).toFixed(2)}
         </p>
       </div>
     `;
