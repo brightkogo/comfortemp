@@ -1374,7 +1374,7 @@ export const AdminDashboardView: React.FC<AdminDashboardViewProps> = ({
                   />
                 </label>
                 <label className="block space-y-1">
-                  <span className="font-medium">Price (USD)</span>
+                  <span className="font-medium">Price (GHS)</span>
                   <input
                     type="number"
                     min="0.01"
