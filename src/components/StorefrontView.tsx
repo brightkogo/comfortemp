@@ -181,7 +181,7 @@ export const StorefrontView: React.FC<StorefrontViewProps> = ({
             <Watch className="w-4 h-4 text-[#9A7B4F] shrink-0 mt-0.5" aria-hidden="true" />
             <div>
               <p className="text-xs font-semibold text-[#141413]">Complimentary Shipping</p>
-              <p className="text-xs text-[#78716C] mt-0.5">On orders over $250 worldwide</p>
+              <p className="text-xs text-[#78716C] mt-0.5">On orders over {formatCurrency(FREE_SHIPPING_THRESHOLD)} worldwide</p>
             </div>
           </div>
         </div>
